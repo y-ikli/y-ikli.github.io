@@ -1,0 +1,28 @@
+site_name: "Younes IKLI"
+site_description: "Consultant Data Engineer chez eXalt."
+site_url: https://y-ikli.github.io/
+site_author: Younes IKLI
+
+nav:
+  - index.md
+
+theme:
+  name: material
+  language: fr
+  custom_dir: overrides
+  font:
+    text: Inter
+  palette:
+    - scheme: default
+      toggle:
+        icon: material/weather-night
+        name: Mode sombre
+    - scheme: slate
+      toggle:
+        icon: material/weather-sunny
+        name: Mode clair
+
+plugins: []
+
+markdown_extensions:
+  - attr_list
